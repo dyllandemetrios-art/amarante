@@ -6,25 +6,20 @@ Ce bloc est réécrit à chaque lot. Ne pas le compléter.
 
 ### Dernier lot fini
 
-- Lot 16 (textes du prologue V4 et noms des PNJ), le 13 décembre 2026. Récit : `Docs/Specs/Prologue-Beziers-V4.md`, il remplace la V2.
-- Décisions de Dyllan : aucun « Encore » à l'hospice ; le croisé tué est raconté par un texte seulement.
-- Avant lui : lot 15 (E pour passer, débris masqués, PNJ qui viennent, poussée de Vidal, relevé) et lot 14.
-- QA du lot 16 : aucun défaut bloquant (`Docs/Reports/QA-Lot16.md`). Durée d'une narration corrigée ensuite, non rejouée.
-- Rapport : `Docs/Reports/Lot16.md`. À tester : `Docs/A_TESTER_LOT16.md`.
-- **Combat : Dyllan le refait lui-même. Ne pas y toucher.**
+- Lot 17A (Git et conformité au GDD), le 19 décembre 2026. Avant lui : lot 17B (agrandissement de la carte, autre session, sans rapport) et lot 16.
+- Git : dépôt public `dyllandemetrios-art/amarante`, branche `main`, tag `lot16` puis `lot17-conformite`. Seul le travail de Dyllan est publié (voir `Docs/Reports/Licences-Content.md`). Packs tiers ignorés. Branche locale `archive/etat-local-initial` non publiée.
+- Options d'accessibilité sur l'écran de départ (QTE allongés, texte plus grand, fond opaque), bouton « Retour à l'écran de départ ». Réglage `bEcranDepartAttend` sur `CERT_Prologue`.
+- QA du lot 17A : un FAIL (Accessed None après Recommencer, bouton tronqué), corrigé ensuite, vérifié par l'auteur seulement.
+- Rapports : `Docs/Reports/Lot17A.md`, `QA-Lot17A.md`, `Conformite-Lot17.md`. À tester : `Docs/A_TESTER_LOT17A.md`. Assets : `Docs/Assets-A-Telecharger.md`.
+- **Combat : Dyllan le refait lui-même. Pause protégée. Ne pas y toucher.**
 
 ### Build
 
-- `D:\GameDev\Builds\Amarante\Mandat-Lot16`. Les builds 13 à 15 sont dépassées.
-- Ne jamais écraser une build existante.
-
-### Étiquette Git
-
-- Aucune. Git n'est pas prêt (voir Décisions en attente).
+- `D:\GameDev\Builds\Amarante\Mandat-Lot17A`. Les builds précédentes sont dépassées. Ne jamais écraser une build.
 
 ### Non vérifié
 
-- Jeu à la main, manette, son à l'oreille, plein écran, parcours dans la build.
+- Jeu à la main, manette, clic sur « Retour à l'écran de départ », 16:9, son.
 
 ### Travail de Codex du 7 décembre (à préserver)
 
@@ -34,10 +29,14 @@ Ce bloc est réécrit à chaque lot. Ne pas le compléter.
 
 ### Prochain lot
 
-- Aucun lot ouvert. Attendre les retours de Dyllan sur `Docs/A_TESTER_LOT16.md`.
+- Aucun lot ouvert. Attendre les retours de Dyllan sur `Docs/A_TESTER_LOT17A.md`.
 - Mandat canon : `Docs/Canon/Canon-Prototype.md` et protocole en mémoire.
 
 ### Décisions en attente de Dyllan
+
+- Lot 17A : remappage, zones mortes, vibrations demandent la pause (protégée). Lot sur la pause ?
+- Lot 17A : l'écran de départ attend un clic ; « QTE allongés » raccourcit la pierre. Garder ?
+- Dépôt public : garder public (travail seul) ou passer en privé pour y mettre les packs ?
 
 - Lot 16 : « Sensibilite » sans accent dans le menu pause (pause protégée) ; autoriser la correction ?
 - Lot 16 : « Trencavel » non affiché ; pensée « Dieu reconnaîtra les siens… » sans marque d'Aëlya.
