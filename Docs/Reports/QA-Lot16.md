@@ -1,0 +1,7 @@
+# QA lot 16 (13/12/2026, éditeur, touches simulées). Relevé : scratchpad `qa16/releve16_E.txt`. Aucune capture.
+1. Textes V4 : PASS. Toutes les phrases entre guillemets affichées figurent mot pour mot dans la V4 ; aucun « Encore » à l'hospice, « ce mot lui venait » et « Elle courait. Encore. » absents ; cri « Mort aux hérétiques ! » ; vouvoiement ; pas d'exhortation V2. Remarque : « Dieu reconnaîtra les siens… Et vous, que reconnaissez-vous en eux ? » s'affiche sans dire que c'est Aëlya qui pense.
+2. Noms et invites : PASS avec réserve. Noms corrects, aucun nom interne ; « Parler au drapier / à la boulangère / au porteur d'eau » suivis des bonnes répliques. Trencavel n'est affiché nulle part (narration V4 omise). Invites vieille femme / garçon non vues à l'écran.
+3. Parcours avec E jusqu'à « Elle voulait se souvenir. Elle voulait comprendre. » : PASS (207 s de jeu) ; hospice relevé identique au relevé auteur. « Un croisé la menaçait. » : FAIL léger, visible 1,1 s puis remplacé par la consigne ; attendu environ 2,5 s.
+4. Échec « Un croisé vous a rattrapée. », Reprendre (saisie relancée à 2700,15000 puis réussie), Recommencer par la pause (retour à -1850,15000, drapeaux remis) : PASS. « Accessed None » : 0.
+5. Faute restante : menu pause « Sensibilite », attendu « Sensibilité » (relevé auteur, non revu à l'écran).
+6. Fin : jeu arrêté, aucun paquet à enregistrer, carte inchangée (md5), mes rappels désenregistrés. NON VÉRIFIÉ : manette, jeu à la main, build, parade ratée, `bCombatActif`, `bPoursuiteActive`.

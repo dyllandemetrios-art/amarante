@@ -1,0 +1,14 @@
+# Lot 14 : corrections du test et prologue V2 (12/12/2026)
+- Fait, points 1 à 4 : marche seule avant le cri, fond noir des dialogues, caméra et fumée sur la tour, textes V2 à la maison.
+- Points 5 et 6 : plus de patrouille derrière ; le ribaud guette avant la course ; 4 obstacles mortels ; caméra reculée (`DistanceCameraGuetteur`).
+- Points 7 et 8 : nef agrandie, deux PNJ à qui parler, comptine, retrouvailles ; pierre à maintenir, poupée, fuite (`CERT_Nef`).
+- Points 9 à 12 : « épée » partout, phrase d'Amaury, hospice une réplique à la fois, écran avant prologue (`WBP_AmaranteAvantPrologue`).
+- Réglages : `OpaciteFondDialogues` 0,65 et `VitesseBoutiques` 220 (`BP_AmaranteCharacter`). Combat : fichiers identiques à avant le lot.
+- Durée mesurée par script : 4 min 05 jusqu'à l'écran de fin. Un joueur qui lit mettra plus longtemps.
+- QA (`QA-Lot14.md`) : parcours par défaut PASS ; FAIL si `bPoursuiteActive` est décoché.
+- Ce FAIL et les défauts mineurs de la QA sont corrigés, testés par leur auteur seulement.
+- Build : `D:\GameDev\Builds\Amarante\Mandat-Lot14`, faite après les correctifs.
+- Reste à juger : ribaud visible à l'approche, lisibilité des obstacles, comptine (son fabriqué par script, provisoire).
+- Reste à faire : ta cinématique d'ouverture, tes cinématiques, ton combat, les dialogues de la maison.
+- Écarts : « barrer » reste proposé à la porte ; textes de la maison condensés ; la poutre noire flotte toujours dans la nef.
+- Non vérifié : jeu à la main, manette, son à l'oreille, plein écran, parcours dans la build.

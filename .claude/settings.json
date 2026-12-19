@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(/Content/**)",
+      "Edit(/Config/**)",
+      "Edit(/Source/**)",
+      "Edit(/Plugins/**)",
+      "Edit(/*.uproject)"
+    ]
+  }
+}

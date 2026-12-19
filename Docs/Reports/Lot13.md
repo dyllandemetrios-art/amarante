@@ -1,0 +1,14 @@
+# Lot 13 : nouveau prologue de Béziers (12/12/2026)
+- Fait : les 9 scènes, dans `BP_AmarantePrologue` (acteur `CERT_Prologue`). Décocher `bPrologueBeziers` rend l'ancien parcours. Rien de supprimé, pause non touchée.
+- Durées (pilote automatique, sans lecture), en secondes : boutiques 22, maison 13, croisé 27, Madeleine 12, effondrement 19.
+- Rues 8, porte de la ville 27, chevalier 31, hospice 56. Total 3 min 34, contre 9 min 30 estimées et 15 min possibles.
+- Porte : après « barrer » ou temps écoulé, « Ouvrir » seul revient. La grand-rue n'est plus prise dans le nouveau mode.
+- QA : FAIL (`QA-Lot13.md`) sur un tutoiement à l'hospice et un blocage au chevalier si `bCombatActif` est décoché.
+- Correctifs après QA : les deux points, plus « rattrapée », « Ramasser le sabre » et la réplique B. Testés par leur auteur, pas par la QA.
+- Si `bCombatActif` est décoché, il est recoché pour la scène 8.
+- Build `D:\GameDev\Builds\Amarante\Mandat-Lot13-b` : avec tous les correctifs, lancée deux fois, 0 erreur. `Mandat-Lot13` est dépassée.
+- Non vérifié : manette, jeu à la main, parcours dans la build, cadrage de la porte de la ville en 16:9.
+- Rendu simple : chariot et chevaux en volumes, seul le moine avance, l'accroupi d'Aëlya se voit peu.
+- Reste : textes à réécrire par Dyllan, « Cinématique prévue » et mentions « provisoire » visibles, durées à étoffer, sons.
+- Écart avec le roman : à la Madeleine, ce sont les PNJ qui rassurent Aëlya.
+- Incident : un plantage de l'éditeur pendant une capture (fenêtre réduite puis restaurée), rien perdu.
