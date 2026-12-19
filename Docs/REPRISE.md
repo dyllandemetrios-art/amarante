@@ -6,16 +6,15 @@ Ce bloc est réécrit à chaque lot. Ne pas le compléter.
 
 ### Dernier lot fini
 
-- Lot 17A (Git et conformité au GDD), le 19 décembre 2026. Avant lui : lot 17B (agrandissement de la carte, autre session, sans rapport) et lot 16.
-- Git : dépôt public `dyllandemetrios-art/amarante`, branche `main`, tag `lot16` puis `lot17-conformite`. Seul le travail de Dyllan est publié (voir `Docs/Reports/Licences-Content.md`). Packs tiers ignorés. Branche locale `archive/etat-local-initial` non publiée.
-- Options d'accessibilité sur l'écran de départ (QTE allongés, texte plus grand, fond opaque), bouton « Retour à l'écran de départ ». Réglage `bEcranDepartAttend` sur `CERT_Prologue`.
-- QA du lot 17A : un FAIL (Accessed None après Recommencer, bouton tronqué), corrigé ensuite, vérifié par l'auteur seulement.
-- Rapports : `Docs/Reports/Lot17A.md`, `QA-Lot17A.md`, `Conformite-Lot17.md`. À tester : `Docs/A_TESTER_LOT17A.md`. Assets : `Docs/Assets-A-Telecharger.md`.
-- **Combat : Dyllan le refait lui-même. Pause protégée. Ne pas y toucher.**
+- Lot 17C (options de la pause), le 19 décembre 2026, avec l'accord de Dyllan pour toucher la pause. Avant lui : lot 17A (Git, conformité, écran de départ) et lot 17B.
+- Pause : « Sensibilité » accentué, zone morte, vibrations, accroupi maintenir ou basculer, remappage clavier d'Interagir, Esquiver, S'accroupir, « Réinitialiser les touches ». Réglages dans `Reglages.sav`.
+- QA du lot 17C : PASS sauf Échap et l'ancien parcours complet (non vérifiés). Rapports : `Docs/Reports/Lot17C.md`, `QA-Lot17C.md`. À tester : `Docs/A_TESTER_LOT17C.md`.
+- Git : dépôt public `dyllandemetrios-art/amarante`, branche `main`, tags `lot16`, `lot17-conformite`, `lot17c`. Seul le travail de Dyllan est publié.
+- **Combat : Dyllan le refait lui-même. Ne pas y toucher.**
 
 ### Build
 
-- `D:\GameDev\Builds\Amarante\Mandat-Lot17A`. Les builds précédentes sont dépassées. Ne jamais écraser une build.
+- `D:\GameDev\Builds\Amarante\Mandat-Lot17C`. Les builds précédentes sont dépassées. Ne jamais écraser une build.
 
 ### Non vérifié
 
@@ -29,12 +28,12 @@ Ce bloc est réécrit à chaque lot. Ne pas le compléter.
 
 ### Prochain lot
 
-- Aucun lot ouvert. Attendre les retours de Dyllan sur `Docs/A_TESTER_LOT17A.md`.
+- Aucun lot ouvert. Attendre les retours de Dyllan sur `Docs/A_TESTER_LOT17A.md` et `A_TESTER_LOT17C.md`.
 - Mandat canon : `Docs/Canon/Canon-Prototype.md` et protocole en mémoire.
 
 ### Décisions en attente de Dyllan
 
-- Lot 17A : remappage, zones mortes, vibrations demandent la pause (protégée). Lot sur la pause ?
+- Lot 17C : esquive bloquée pendant tout le prologue ; invites en dur qui ne suivent pas les touches ; noms de touches en anglais ; remappage manette ?
 - Lot 17A : l'écran de départ attend un clic ; « QTE allongés » raccourcit la pierre. Garder ?
 - Dépôt public : garder public (travail seul) ou passer en privé pour y mettre les packs ?
 
