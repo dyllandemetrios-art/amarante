@@ -6,38 +6,37 @@ Ce bloc est réécrit à chaque lot. Ne pas le compléter.
 
 ### Dernier lot fini
 
-- Lot 18, le 20 décembre 2026 : 18A (ensevelissement du poursuivant, Madeleine guidée en marche forcée), 18B (suite V4 de « Vidal ? » à l'hospice, réglage `bSuiteV4`), 18C (combat V2).
-- **Combat : autorisé et refait au lot 18C**, dossier `Content/Amarante/CombatV2/`, acteur `CERT_CombatV2`. Ancien combat gardé : décocher `bCombatV2` (dans la carte, pas en jeu).
-- QA du lot 18 : PASS, aucun défaut bloquant. Ancien combat (`bCombatV2` décoché) non vérifié par la QA, vérifié par l'auteur. Rapports : `Docs/Reports/Lot18A.md`, `Lot18B.md`, `Lot18C.md`, `QA-Lot18.md`. À tester : `Docs/A_TESTER_LOT18.md`.
-- Codex (19 h 38 à 19 h 47) : matériaux sur le parcours, 254 acteurs de décor `MV_Ville_` / `MV_Rives_`, exposition manuelle du PostProcessVolume global. Conservé.
-- Git : rien n'est commité depuis `lot17c`. Le dépôt public exige d'exclure `Content/MedievalVillage` et `Content/Imports_A_Valider` (non encore dans `.gitignore`) ; la carte y fait référence.
-- Aucune copie de sauvegarde de la carte (copie de `Content/` interdite par règle). Seules des empreintes sha1 existent.
+- Lot 19, le 24 décembre 2026 : retrait complet du combat (ancien et V2), avec l'accord de Dyllan. Branche `agent/retrait-combat`, pas fusionnée : Dyllan teste d'abord.
+- **Combat : retiré. Dyllan le refait lui-même.** Point de branchement unique : commentaire « COMBAT : Dyllan » dans `BP_AmarantePrologue`, `COMBAT_Entree` (arrivée du croisé) et `COMBAT_Sortie` (lance l'effondrement). Durées sur `CERT_Prologue`.
+- Supprimé : `BP_AmaranteCombat`, dossier `CombatV2` (9 assets), `IA_AmaranteAttaquer` et ses touches dans `Content/Input/IMC_Default` (dossier hors Git), 9 acteurs `CERT_Combat`, `CERT_CombatV2`, `CERT_18C_*`. Gardé : épée de Codex (`CERT_Epee` caché en jeu), pause, esquive, « QTE allongés ».
+- QA du lot 19 : PASS sur 6 points. Rapports : `Docs/Reports/Lot19.md`, `QA-Lot19.md`. À tester : `Docs/A_TESTER_LOT19.md`.
+- Git : `main` = lot 18 (tags `lot18`, `avant-refonte-combat`, retour au combat V2). Conventions : `Docs/Conventions-Git.md`. Le dossier de travail reste sur la branche `rue-marchande-locale`.
+- Incident : l'éditeur a réenregistré 3 Control Rigs de packs du moteur (AnimGenExample, BitpartAI) et `Content/Characters/.../CR_Mannequin_FootIK`. Hors dépôt. Réinstaller ces packs si un défaut apparaît.
 
 ### Build
 
-- `D:\GameDev\Builds\Amarante\Mandat-Lot18` : 0 erreur, deux lancements sans erreur. Les builds précédentes sont dépassées. Ne jamais écraser une build.
+- `D:\GameDev\Builds\Amarante\Mandat-Lot19` : 0 erreur, deux lancements sans erreur. Ne jamais écraser une build.
 
 ### Non vérifié
 
-- Combat à la main et à la manette, ressenti, son ; rue en feu très orangée ; détection des coups du croisé si le jeu tombe sous ~3 images/s ; 2 parades précoces sur 3 sans effet (QA, cause inconnue).
+- Jeu à la main et à la manette, ressenti du noir court, bascule de `bPoursuiteActive`.
+- `Reglages.sav` réécrit par le jeu à l'ouverture de la pause pendant la QA (normal, à vérifier par Dyllan).
+- Défaut ancien : un acteur réclame `Combat/AS_AmaranteChocRibaud`, absent.
 
 ### Travail de Codex du 7 décembre (à préserver)
 
 - Nouvelle épée : `BP_AmaranteEpee` (`VisuelEpee`), acteur `CERT_Epee`, dossier `Content/Amarante/Art/Epee`. Source : `Content/free_medieval_sword.glb`.
-- Packs retirés (accord de Dyllan) : `EuropeanBeech` et `Bitpart-Medieval`, 11 acteurs de `L_Test_Assets`. `Config/DefaultGameplayTags.ini` modifié.
 - Un fichier Bitpart reste : `Content/Bitpart-Medieval/DataAssets/Bitpart-MedievalTags.uasset`. Ne pas y toucher sans Dyllan.
 
 ### Prochain lot
 
-- Aucun lot ouvert. Attendre les retours de Dyllan sur `Docs/A_TESTER_LOT18.md`. Codex peut reprendre, un seul agent dans Unreal à la fois.
+- Aucun lot ouvert. Attendre le test de Dyllan sur `Docs/A_TESTER_LOT19.md`, puis sa décision de fusion.
 - Mandat canon : `Docs/Canon/Canon-Prototype.md` et protocole en mémoire.
 
 ### Décisions en attente de Dyllan
 
-- Lot 18 : commit et tag du lot 18 ? Dépôt public : exclure MedievalVillage et Imports_A_Valider d'abord.
-- Lot 18C : le GDD dit « une attaque, un ennemi, trois touches » ; le combat V2 demande deux parades avant. Garder ?
-- Lot 18C : gestes de lance pour l'épée, débris et croix en cubes, barre de santé cachée (`bAfficherSante`). Remplacer ?
-- Lot 18C : `Reglages.sav` a gardé une ligne de plus (touche d'esquive remise sur Espace).
+- Lot 19 : fusionner `agent/retrait-combat` dans `main` ?
+- Lot 19 : le GDD prévoit « une attaque, un ribaud, trois touches » ; le prototype n'a plus de combat ni de touche d'attaque jusqu'à ton combat.
 - Lot 18B : coup du débris surtout raconté au noir, fondus courts, la femme sans geste ni voix.
 
 - Lot 17C : esquive bloquée pendant tout le prologue ; invites en dur qui ne suivent pas les touches ; noms de touches en anglais ; remappage manette ?
