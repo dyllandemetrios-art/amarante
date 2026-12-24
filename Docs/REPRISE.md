@@ -6,32 +6,39 @@ Ce bloc est réécrit à chaque lot. Ne pas le compléter.
 
 ### Dernier lot fini
 
-- Lot 17C (options de la pause), le 19 décembre 2026, avec l'accord de Dyllan pour toucher la pause. Avant lui : lot 17A (Git, conformité, écran de départ) et lot 17B.
-- Pause : « Sensibilité » accentué, zone morte, vibrations, accroupi maintenir ou basculer, remappage clavier d'Interagir, Esquiver, S'accroupir, « Réinitialiser les touches ». Réglages dans `Reglages.sav`.
-- QA du lot 17C : PASS sauf Échap et l'ancien parcours complet (non vérifiés). Rapports : `Docs/Reports/Lot17C.md`, `QA-Lot17C.md`. À tester : `Docs/A_TESTER_LOT17C.md`.
-- Git : dépôt public `dyllandemetrios-art/amarante`, branche `main`, tags `lot16`, `lot17-conformite`, `lot17c`. Seul le travail de Dyllan est publié.
-- **Combat : Dyllan le refait lui-même. Ne pas y toucher.**
+- Lot 18, le 20 décembre 2026 : 18A (ensevelissement du poursuivant, Madeleine guidée en marche forcée), 18B (suite V4 de « Vidal ? » à l'hospice, réglage `bSuiteV4`), 18C (combat V2).
+- **Combat : autorisé et refait au lot 18C**, dossier `Content/Amarante/CombatV2/`, acteur `CERT_CombatV2`. Ancien combat gardé : décocher `bCombatV2` (dans la carte, pas en jeu).
+- QA du lot 18 : PASS, aucun défaut bloquant. Ancien combat (`bCombatV2` décoché) non vérifié par la QA, vérifié par l'auteur. Rapports : `Docs/Reports/Lot18A.md`, `Lot18B.md`, `Lot18C.md`, `QA-Lot18.md`. À tester : `Docs/A_TESTER_LOT18.md`.
+- Codex (19 h 38 à 19 h 47) : matériaux sur le parcours, 254 acteurs de décor `MV_Ville_` / `MV_Rives_`, exposition manuelle du PostProcessVolume global. Conservé.
+- Git : rien n'est commité depuis `lot17c`. Le dépôt public exige d'exclure `Content/MedievalVillage` et `Content/Imports_A_Valider` (non encore dans `.gitignore`) ; la carte y fait référence.
+- Aucune copie de sauvegarde de la carte (copie de `Content/` interdite par règle). Seules des empreintes sha1 existent.
 
 ### Build
 
-- `D:\GameDev\Builds\Amarante\Mandat-Lot17C`. Les builds précédentes sont dépassées. Ne jamais écraser une build.
+- `D:\GameDev\Builds\Amarante\Mandat-Lot18` : 0 erreur, deux lancements sans erreur. Les builds précédentes sont dépassées. Ne jamais écraser une build.
 
 ### Non vérifié
 
-- Jeu à la main, manette, clic sur « Retour à l'écran de départ », 16:9, son.
+- Combat à la main et à la manette, ressenti, son ; rue en feu très orangée ; détection des coups du croisé si le jeu tombe sous ~3 images/s ; 2 parades précoces sur 3 sans effet (QA, cause inconnue).
 
 ### Travail de Codex du 7 décembre (à préserver)
 
-- Nouvelle épée : `BP_AmaranteEpee` (`VisuelEpee`), acteur `CERT_Epee`, dossier `Content/Amarante/Art/Epee`. Source : `Content/free_medieval_sword.glb`. Touche E / X à valider à la main.
+- Nouvelle épée : `BP_AmaranteEpee` (`VisuelEpee`), acteur `CERT_Epee`, dossier `Content/Amarante/Art/Epee`. Source : `Content/free_medieval_sword.glb`.
 - Packs retirés (accord de Dyllan) : `EuropeanBeech` et `Bitpart-Medieval`, 11 acteurs de `L_Test_Assets`. `Config/DefaultGameplayTags.ini` modifié.
 - Un fichier Bitpart reste : `Content/Bitpart-Medieval/DataAssets/Bitpart-MedievalTags.uasset`. Ne pas y toucher sans Dyllan.
 
 ### Prochain lot
 
-- Aucun lot ouvert. Attendre les retours de Dyllan sur `Docs/A_TESTER_LOT17A.md` et `A_TESTER_LOT17C.md`.
+- Aucun lot ouvert. Attendre les retours de Dyllan sur `Docs/A_TESTER_LOT18.md`. Codex peut reprendre, un seul agent dans Unreal à la fois.
 - Mandat canon : `Docs/Canon/Canon-Prototype.md` et protocole en mémoire.
 
 ### Décisions en attente de Dyllan
+
+- Lot 18 : commit et tag du lot 18 ? Dépôt public : exclure MedievalVillage et Imports_A_Valider d'abord.
+- Lot 18C : le GDD dit « une attaque, un ennemi, trois touches » ; le combat V2 demande deux parades avant. Garder ?
+- Lot 18C : gestes de lance pour l'épée, débris et croix en cubes, barre de santé cachée (`bAfficherSante`). Remplacer ?
+- Lot 18C : `Reglages.sav` a gardé une ligne de plus (touche d'esquive remise sur Espace).
+- Lot 18B : coup du débris surtout raconté au noir, fondus courts, la femme sans geste ni voix.
 
 - Lot 17C : esquive bloquée pendant tout le prologue ; invites en dur qui ne suivent pas les touches ; noms de touches en anglais ; remappage manette ?
 - Lot 17A : l'écran de départ attend un clic ; « QTE allongés » raccourcit la pierre. Garder ?

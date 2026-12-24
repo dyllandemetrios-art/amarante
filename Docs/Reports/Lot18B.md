@@ -1,0 +1,13 @@
+# Lot 18B : de l'effondrement à l'hospice, plus proche de la V4
+- **Défauts 18A corrigés** : famille moins éclairée et lisible ; garçon assis contre le pilier, éclairé, la caméra se tourne vers lui ; tête du poursuivant cachée sous deux blocs.
+- **Madeleine** : effondrement recadré (toute la famille visible), amas de pierres, poupée éclairée. Départ à contrecœur : pas lent jusqu'à la sortie, trois phrases V4.
+- **Rue en feu** : air sombre, flammes, fumées, corps immobiles, femme qui appelle. Les barres noires deviennent des poutres en feu. Le texte « Glissez-vous sous les bras » est remplacé.
+- **Porte** : chariot visible depuis la rue, encore là pendant le combat. Moine en habit blanc à cheval, cavaliers sombres. Au regard, le bruit de la ville baisse (`S_VilleEnFeu_Provisoire`, son fabriqué par script, provisoire).
+- **Hospice** : Aëlya reste alitée, plafond, religieuse au chevet, puis la supérieure s'assoit au bord du lit.
+- **Réglages** : CERT_Prologue, catégories « Suite V4 » (`bSuiteV4` décoché = mise en scène d'avant pour l'essentiel ; restent les textes, les teintes et le trajet du moine) ; CERT_Nef, « Madeleine guidée ».
+- **Testé (pilote, un passage chacun)** : parcours complet des boutiques à l'écran de fin, Recommencer, reprise après échec de poursuite, ancien parcours au lancement seulement (aucun ajout visible), 0 « Accessed None ». Les 9 empreintes du combat sont identiques.
+- **Non vérifié** : son à l'oreille, manette, grande taille de texte, `bSuiteV4` décoché en jeu, ancien parcours joué en entier, build, images par seconde dans la rue.
+- **Écarts restants, par importance** : 1. le débris à la tête se lit surtout dans le texte sur fond noir (combat interdit ici) ; 2. le croisé est déjà visible pendant la scène de la porte et attend debout ; 3. fondus courts entre rue, porte et combat ; 4. la femme n'a ni geste ni voix ; 5. la religieuse ne s'éloigne pas ; 6. chevaux, robes et coiffes en volumes simples.
+- **À arbitrer** : le « Encore… » de la V4 à l'hospice reste absent (décision prise).
+- **Fichiers changés (43)** : `BP_AmarantePrologue`, `BP_AmaranteNef` ; acteurs CERT_Prologue, CERT_Nef, CERT_Nef_Garcon, CERT_Nef18_Lumiere_Garcon (déplacée), 5 CERT_Nef18_Assis, 32 CERT_Porte_* (teintes). Liste : `Saved/Lot18B/changes_noms.txt`.
+- **Fichiers nouveaux (165)** : le son, 158 acteurs CERT_18B_*, 6 dossiers de carte. Liste : `Saved/Lot18B/nouveaux_noms.txt` (elle contient aussi 579 fichiers d'autres cartes, absents du relevé de départ et sans lien avec ce lot). Captures : `Saved/Lot18B/final/`.
